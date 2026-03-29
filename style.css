@@ -1,0 +1,29 @@
+html, body {
+    background: #DEF7FA;
+    color: #000000;
+}
+
+.navigation {
+    border: thin solid #000000;
+    border-radius: 10px;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 5px;
+    background: #BFC6C7;
+    text-align: center;
+}
+
+.navigation .navigation-link, .navigation-link:visited {
+    color: #03343b;
+    background: #c0a6a6;
+    padding: 4px 4px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navigation .navigation-link:hover {
+    color: #093b4e;
+    background: #DEF7FA;
+    padding: 4px 4px;
+    border-radius: 5px;
+}
