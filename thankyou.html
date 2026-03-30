@@ -10,7 +10,7 @@
 
       for (var i = 0; i < vars.length; i++) {
         var pair = vars[i].split("=");
-          document.write(pair[0] + ": " + pair[1] + "<br />");
+          document.write(pair[0] + ": " + pair[1] + "<br>");
       }
     }
   </script>
@@ -19,13 +19,26 @@
 </head>
 
 <body>
-  <div class="container">
-    <h2>Thank you for requesting an appt! We will be in touch soon!</h2>
 
-    <script>
-      printQuery();
-    </script>
-  </div>
+  <nav class="navigation">
+          <a class="navigation-link" href="index.html">Homepage</a> |
+          <a class="navigation-link" href="rooms.html">Rooms</a> |
+          <a class="navigation-link" href="request.html">Request Information</a>
+  </nav>
+
+  <main>
+      <h1>Nobodies Room</h1>
+      <h2 class="current-page">Request Information</h2>
+      <section class="page-main">
+        <script>
+          printQuery();
+        </script>
+      </section>
+  </main>
+
+  <footer>
+      <p>&copy;2026 Nobodie's Room</p>
+  </footer>
 </body>
 
 </html>
