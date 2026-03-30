@@ -6,6 +6,7 @@ html, body {
 .navigation {
     position: sticky;
     top: 0;
+    z-index: 1000;
     border: thin solid #000000;
     border-radius: 10px;
     margin: 10px 10px 10px 10px;
@@ -46,7 +47,50 @@ main h1 {
     text-align: center;
 }
 
+.text-page {
+    font-size: 2em;
+    padding-left: 10px;
+}
 
+.text-page-right {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: right;
+}
+
+.image-left {
+    max-width: 500px;
+    border-radius: 10px;
+    float: left;
+    margin-right: 10px;
+}
+
+.page-main {
+    display: flow-root;
+    width: 75%;
+    margin: auto;
+    
+}
+
+.link-page, .link-page:visited {
+    color: #6dc8df;
+}
+.link-page:hover {
+    color: #7ccf79;
+}
+
+table {
+    border: thin solid #000000;
+    margin: auto;
+}
+
+table tr th {
+    border: thin solid #FFFFFF;
+}
+
+table tr td {
+    border: thin solid orange;
+}
 
 footer {
     position: sticky;
